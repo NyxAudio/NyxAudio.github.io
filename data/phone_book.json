@@ -108,7 +108,18 @@
       },
       {
         "name": "Rival",
-        "file": "Penon Rival"
+        "file": [
+          "Penon Rival",
+          "Penon Rival Bass",
+          "Penon Rival Balanced",
+          "Penon Rival Treble"
+        ],
+        "suffix": [
+          "(Default \\)",
+          "(Bass -)",
+          "(Balanced I)",
+          "(Treble /)"
+        ]
       }
     ]
   },

@@ -47,6 +47,15 @@
     ]
   },
   {
+    "name": "Meze Audio",
+    "phones": [
+      {
+        "name": "Astru",
+        "file": "Meze Astru"
+      }
+    ]
+  },
+  {
     "name": "Moondrop",
     "phones": [
       {

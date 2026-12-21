@@ -1,3 +1,5 @@
+just to check, this is the current json
+
 [
   {
     "name": "7th Acoustics x QoA",
@@ -43,15 +45,6 @@
       {
         "name": "Cadenza",
         "file": "Kiwi Ears Cadenza"
-      }
-    ]
-  },
-  {
-    "name": "Meze Audio",
-    "phones": [
-      {
-        "name": "Astru",
-        "file": "Meze Astru"
       }
     ]
   },
@@ -145,4 +138,26 @@
     "name": "TINHIFI",
     "phones": [
       {
-        "name": "
+        "name": "T2 Pro",
+        "file": "TINHIFI T2 Pro"
+      }
+    ]
+  },
+  {
+    "name": "Unique Melody",
+    "phones": [
+      {
+        "name": "Maven 2 (Crescent)",
+        "file": "UM Maven 2 (Crescent)"
+      },
+      {
+        "name": "MEST Jet Black",
+        "file": "Mest Jet Black"
+      },
+      {
+        "name": "Multiverse Mentor",
+        "file": "Unique Melody Multiverse Mentor"
+      }
+    ]
+  }
+]

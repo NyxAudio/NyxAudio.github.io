@@ -18,7 +18,7 @@ const init_phones = [""],// Optional. Which graphs to display on initial load. N
       watermark_text = "",                 // Optional. Watermark appears behind graphs
       watermark_image_url = "", // Optional. If image file is in same directory as config, can be just the filename
       rig_description = "Clone IEC 711 with KBear 07 tips (unless otherwise specified)",            // Optional. Labels the graph with a description of the rig used to make the measurement, e.g. "clone IEC 711"
-      page_title = "Nyx's IEM Measurements",                     // Optional. Appended to the page title if share URLs are enabled
+      page_title = "NyxAudio",                     // Optional. Appended to the page title if share URLs are enabled
       page_description = "View and compare frequency response graphs for earphones",
       accessories = true,                           // If true, displays specified HTML at the bottom of the page. Configure further below
       externalLinksBar = true,                      // If true, displays row of pill-shaped links at the bottom of the page. Configure further below
@@ -250,7 +250,7 @@ setupGraphAnalytics();
 
 
 // If alt_ is enabled, these are the items added to the header
-let headerLogoText = "NyxAudio",
+let headerLogoText = "Nyx's IEM Measurements",
     headerLogoImgUrl = "",
     headerLinks = [];
 

@@ -63,7 +63,7 @@ const  preference_bounds_name = "Bounds",              // Preference bounds name
        default_treble = 0,                             // Default Custom DF treble gain value
        tiltableTargets = ["KEMAR DF"],                 // Targets that are allowed to be tilted
        compTargets = ["KEMAR DF"],                     // Targets that are allowed to be used for compensation
-       allowCreatorSupport = true;                     // Allow the creator to have a button top right to support them
+       allowCreatorSupport = false;                     // Allow the creator to have a button top right to support them
 
 
 const harmanFilters = [

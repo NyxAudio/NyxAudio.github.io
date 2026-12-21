@@ -1,5 +1,5 @@
 // Configuration options
-const init_phones = ["Thieaudio Valhalla"],// Optional. Which graphs to display on initial load. Note: Share URLs will override this set
+const init_phones = [""],// Optional. Which graphs to display on initial load. Note: Share URLs will override this set
       DIR = "data/",                                // Directory where graph files are stored
       default_channels = ["L","R"],                 // Which channels to display. Avoid javascript errors if loading just one channel per phone
       default_normalization = "dB",                 // Sets default graph normalization mode. Accepts "dB" or "Hz"
@@ -17,8 +17,8 @@ const init_phones = ["Thieaudio Valhalla"],// Optional. Which graphs to display 
       share_url = true,                             // If true, enables shareable URLs
       watermark_text = "",                 // Optional. Watermark appears behind graphs
       watermark_image_url = "", // Optional. If image file is in same directory as config, can be just the filename
-      rig_description = "clone IEC 711",            // Optional. Labels the graph with a description of the rig used to make the measurement, e.g. "clone IEC 711"
-      page_title = "NyxGraph",                     // Optional. Appended to the page title if share URLs are enabled
+      rig_description = "Clone IEC 711 with KBear 07 tips (unless otherwise specified)",            // Optional. Labels the graph with a description of the rig used to make the measurement, e.g. "clone IEC 711"
+      page_title = "Nyx's IEM Measurements",                     // Optional. Appended to the page title if share URLs are enabled
       page_description = "View and compare frequency response graphs for earphones",
       accessories = true,                           // If true, displays specified HTML at the bottom of the page. Configure further below
       externalLinksBar = true,                      // If true, displays row of pill-shaped links at the bottom of the page. Configure further below
@@ -155,7 +155,7 @@ setLayout();
 const 
     // Short text, center-aligned, useful for a little side info, credits, links to measurement setup, etc. 
     simpleAbout = `
-        <p class="center">This web software is based on a heavily modified version of the <a href="https://github.com/mlochbaum/CrinGraph">CrinGraph</a> open source software project by <a href="https://github.com/harutohiroki">HarutoHiroki</a>, with <a href="https://www.teachmeaudio.com/mixing/techniques/audio-spectrum">Audio Spectrum</a>'s definition source.</p>
+        <p class="center">This graph database is maintained by Nyx (Vekpoc) with frequency responses generated via a clone 711 coupler. This web software is based on a heavily modified version of the <a href="https://github.com/mlochbaum/CrinGraph">CrinGraph</a> open source software project by <a href="https://github.com/harutohiroki">HarutoHiroki</a>, with <a href="https://www.teachmeaudio.com/mixing/techniques/audio-spectrum">Audio Spectrum</a>'s definition source.</p>
     `;
     // Which of the above variables to actually insert into the page
     whichAccessoriesToUse = simpleAbout;

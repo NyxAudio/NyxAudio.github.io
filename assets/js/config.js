@@ -254,12 +254,12 @@ let headerLogoText = "NyxAudio",
     headerLogoImgUrl = "",
     headerLinks = [
     {
-        name: "Sample",
-        url: "https://sample.com"
+        name: "",
+        url: ""
     },
     {
-        name: "Sample External",
-        url: "https://sample.com",
+        name: "",
+        url: "",
         external: true
     }
 ];

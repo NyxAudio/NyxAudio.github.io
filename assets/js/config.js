@@ -249,20 +249,10 @@ setupGraphAnalytics();
 
 
 
-// If alt_header is enabled, these are the items added to the header
+// If alt_ is enabled, these are the items added to the header
 let headerLogoText = "NyxAudio",
     headerLogoImgUrl = "",
-    headerLinks = [
-    {
-        name: "",
-        url: ""
-    },
-    {
-        name: "",
-        url: "",
-        external: true
-    }
-];
+    headerLinks = [];
 
 // Source: https://www.teachmeaudio.com/mixing/techniques/audio-spectrum
 let tutorialDefinitions = [
